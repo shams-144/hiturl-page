@@ -6,6 +6,55 @@ The entire site lives in a single self-contained file, [`index.html`](./index.ht
 
 ---
 
+## Who HitUrl Is For
+
+HitUrl is a freemium platform: anyone can start free (no credit card required) and upgrade to Pro or Enterprise as their needs grow. The landing page speaks to three main audiences:
+
+### Agencies & marketing teams
+
+- **One workspace for every client's marketing URLs** — create, organize, and brand short links per client with custom branded domains, so every campaign, ad, and printed asset uses a consistent, recognizable link instead of a long UTM-stuffed URL.
+- **Analytics that prove ROI** — clicks, growth, countries reached, and per-link performance are tracked in one dashboard (the page mockup shows a typical campaign view). Exportable reports help agencies show clients what is working.
+- **Team collaboration** — share link access across team members so account managers, designers, and media buyers work from the same library.
+- **Dynamic QR codes for print and digital** — a single QR code can be placed on packaging, flyers, posters, menus, or digital ads and its destination URL can be changed later without reprinting, while every scan is tracked.
+- **Pixel integration (Facebook, Google, LinkedIn, GTM, GA4, and more)** — fire conversion pixels from short links and QR codes so ad platforms can attribute traffic, retarget visitors, and optimize campaigns. The blog card on the LinkedIn Insight Pixel explains how that tag tracks conversions.
+- **Geo, device, and language targeting** — route visitors by location, device type, or language to the right landing page or app deep link, so a single campaign link serves multiple markets.
+- **Enterprise-ready** — white-label, unlimited team members, SSO, full Developer API access, SLA, and a dedicated account manager.
+
+### Small businesses
+
+- **Look bigger with a free branded presence** — a free plan with up to 50 short links, a bio page, and standard QR codes lets a small shop or local business share a professional link on social profiles, receipts, or signage from day one.
+- **Measure what marketing actually does** — basic click analytics show which channels (social, email, print, Google Business) drive visits, without needing a dedicated analyst.
+- **Printed and digital QR codes that stay valid** — link a QR code to a menu, booking page, or offer and update the destination whenever it changes; no reprinting costs.
+- **Pro when you're ready** — unlimited links, custom branded domain, dynamic QR codes with tracking, advanced analytics, geo/device targeting, pixel integrations, and 5 bio pages for $12/month.
+
+### Influencers & creators
+
+- **Bio pages for "link in bio"** — a mobile-optimized page consolidates every link a creator shares (shop, socials, affiliate links, latest video) and is the focus of the TikTok link-in-bio help article on the page.
+- **Branded short links build recognition** — custom domains turn long affiliate or campaign URLs into trustworthy links followers are more likely to click, and clicks are trackable in real time.
+- **QR codes for offline growth** — creators can add dynamic, customizable QR codes (including logo-branded codes, covered in the help article) to merch, event booths, or video end cards.
+- **Freemium path** — start free with one bio page and standard QR codes; upgrade to Pro for unlimited links, 5 bio pages, advanced analytics, tracking QR codes, and targeting as the audience grows.
+
+### Capability summary
+
+| Capability | What it does | Where it helps |
+| --- | --- | --- |
+| Link shortener | Turns long URLs into short, memorable links | Email, SMS, ads, social posts, print |
+| Custom branded domains | Uses your own domain for short links and bio pages | Agencies (per client), small business branding, creators |
+| Dynamic QR codes | Customizable, logo-brandable QR codes whose destination can be changed anytime | Printed menus, packaging, flyers, posters, events, digital ads |
+| Click analytics & reports | Tracks clicks, growth, countries, and per-link performance | Reporting ROI, choosing channels |
+| Geo & device targeting | Routes visitors by location or device type | Local offers, multi-market campaigns, app deep linking |
+| Language targeting | Sends visitors to the right language/landing page | Multilingual campaigns and regional audiences |
+| Pixel integrations | Connects Facebook, Google, LinkedIn, GTM, GA4, and other tracking pixels | Conversion attribution, retargeting, ad optimization |
+| Bio pages | Mobile landing page collecting multiple links | Instagram, TikTok, and creator profiles |
+| Deep linking | Opens links directly in mobile apps | Commerce and app-growth campaigns |
+| CTA overlays | Adds call-to-action banners over linked pages | Boosting conversions on any destination |
+| Team collaboration | Shared link access for team members | Agencies and growing marketing teams |
+| Developer API | Integrates HitUrl into existing workflows | Automation, custom dashboards, Enterprise |
+
+*Some capabilities are part of paid plans — see the Pricing section on the landing page or https://hiturl.at/ for the current plan breakdown.*
+
+---
+
 ## Live Site
 
 - **HitUrl product:** https://hiturl.at/
